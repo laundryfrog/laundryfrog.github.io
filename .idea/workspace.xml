@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6a8a33d7-f508-4656-bada-84de287c3011" name="Changes" comment="" />
+    <list default="true" id="6a8a33d7-f508-4656-bada-84de287c3011" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "laundryfrog"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/laundryfrog/laundryfrog.github.io",
+    "accountId": "035030f4-429a-46ac-a058-aa17840845eb"
+  }
+}]]></component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -63,6 +77,8 @@
       <workItem from="1752224886708" duration="807000" />
       <workItem from="1752578755281" duration="9836000" />
       <workItem from="1752753383333" duration="6928000" />
+      <workItem from="1752833049086" duration="1593000" />
+      <workItem from="1753879838074" duration="8000" />
     </task>
     <servers />
   </component>
